@@ -41,6 +41,7 @@ Registro de lo que Alex practica, aprende o intenta, separado del detalle técni
 | 2026-11-30 | Ejercicio de DOM: `crearItem`, `llenarLista` y `tablaDeNotas` | En curso |
 | 2026-12-01 | Publicación del proyecto en GitHub (`Progracion-2`) | Terminada |
 | 2026-12-01 | Organización y publicación de las prácticas de JavaScript (carpetas 1, 3 y 4) | Terminada |
+| 2026-12-01 | Ejercicio de funciones: tema, mostrar/ocultar y `data-*` | En curso |
 
 Para añadir una actividad, copia esta línea y cambia los datos:
 `| YYYY-MM-DD | Descripción breve | En curso / Terminada |`
@@ -48,6 +49,14 @@ Para añadir una actividad, copia esta línea y cambia los datos:
 ---
 
 ## Registro
+
+### [2026-12-01] — Creación de `ejercicio2.html`
+
+- **Motivo:** Alex pidió el código del ejercicio de las tres funciones que cambian la página.
+- **Acciones realizadas:** se creó `ejercicio2.html` con `alternarTema`, `mostrarOcultar` y `dato`, más botones y una salida para probarlas.
+- **Archivos afectados:** `ejercicio2.html`, `bitacora.md`, `CLAUDE.md`.
+- **Resultado:** archivo listo para abrir en el navegador y probar los tres casos.
+- **Siguiente paso:** verificar en el navegador y ajustar el valor por defecto de `dato` si el ejercicio indica otro.
 
 ### [2026-12-01] — Carpeta 4 de prácticas agregada
 

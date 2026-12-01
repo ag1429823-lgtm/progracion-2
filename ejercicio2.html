@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ejercicio 2: funciones que cambian la página</title>
+<style>
+body { font-family: system-ui, sans-serif; margin: 20px; }
+body.oscuro { background: #222; color: #eee; }
+button { margin: 4px; padding: 6px 10px; }
+</style>
+</head>
+<body>
+<h1>Funciones que cambian la página</h1>
+<p id="usuario">Alex</p>
+
+<div>
+  <button onclick="probarTema()">Cambiar tema</button>
+  <button onclick="probarMostrar()">Mostrar / ocultar</button>
+  <button onclick="probarDato()">Guardar dato</button>
+</div>
+
+<pre id="salida"></pre>
+
+<script>
+function alternarTema() {
+  return document.body.classList.toggle('oscuro');
+}
+
+function mostrarOcultar(id) {
+  const elemento = document.getElementById(id);
+  if (!elemento) return null;
+  elemento.hidden = !elemento.hidden;
+  return !elemento.hidden;
+}
+
+function dato(id, clave, valor = 'n/d') {
+  const elemento = document.getElementById(id);
+  elemento.dataset[clave] = String(valor);
+  return elemento.dataset[clave];
+}
+
+const salida = document.getElementById('salida');
+
+function probarTema() {
+  const activo = alternarTema();
+  salida.textContent = activo ? 'Tema oscuro activado' : 'Tema claro activado';
+}
+
+function probarMostrar() {
+  const visible = mostrarOcultar('usuario');
+  salida.textContent = '¿Visible?: ' + visible;
+}
+
+function probarDato() {
+  const guardado = dato('usuario', 'usuarioId', 42);
+  const atributo = document.getElementById('usuario').getAttribute('data-usuario-id');
+  salida.textContent = 'Guardado: ' + guardado + ' — atributo: ' + atributo;
+}
+</script>
+</body>
+</html>
