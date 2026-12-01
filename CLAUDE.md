@@ -70,7 +70,14 @@ Lugares, comandos y material de consulta para esta carpeta.
 - *Pendiente: añadir documentación de APIs, repositorios, librerías o guías que se usen en el proyecto.*
 
 ### Comandos útiles
-- *Pendiente: añadir comandos de instalación, ejecución, pruebas y despliegue una vez definido el stack.*
+- Git incluido con GitHub Desktop: `C:\Users\ag142\AppData\Local\GitHubDesktop\app-3.6.10\resources\app\git\cmd\git.exe` (la ruta cambia si se actualiza la app).
+- Repositorio remoto: https://github.com/ag1429823-lgtm/progracion-2
+- Subir cambios:
+  ```
+  git add .
+  git commit -m "descripción del cambio"
+  git push
+  ```
 
 ### Variables y configuración
 - *Pendiente: listar variables de entorno necesarias (sin incluir sus valores sensibles).*
@@ -106,3 +113,4 @@ Lugares, comandos y material de consulta para esta carpeta.
 | 2026-11-25 | Perfil actualizado con el nombre Alex, su nivel (HTML básico/intermedio, JS inicial) y su preferencia de explicaciones línea por línea. |
 | 2026-11-30 | Se añadió la obligación de registrar las actividades de Alex en la sección «Actividades de Alex» de `bitacora.md`. |
 | 2026-11-30 | Se añadió `ejercicio.html` a los recursos de la carpeta. |
+| 2026-12-01 | Proyecto publicado en GitHub y comandos de Git documentados. |

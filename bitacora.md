@@ -39,6 +39,7 @@ Registro de lo que Alex practica, aprende o intenta, separado del detalle técni
 | Fecha | Actividad | Estado |
 |---|---|---|
 | 2026-11-30 | Ejercicio de DOM: `crearItem`, `llenarLista` y `tablaDeNotas` | En curso |
+| 2026-12-01 | Publicación del proyecto en GitHub (`Progracion-2`) | Terminada |
 
 Para añadir una actividad, copia esta línea y cambia los datos:
 `| YYYY-MM-DD | Descripción breve | En curso / Terminada |`
@@ -46,6 +47,14 @@ Para añadir una actividad, copia esta línea y cambia los datos:
 ---
 
 ## Registro
+
+### [2026-12-01] — Publicación del proyecto en GitHub
+
+- **Motivo:** Alex pidió subir los trabajos a GitHub.
+- **Acciones realizadas:** se inicializó el repositorio local en `main`, se hizo el primer commit, se configuró el gestor de credenciales de GitHub Desktop y se subió el proyecto al repositorio público `Progracion-2`.
+- **Archivos afectados:** todos los de la carpeta (commit `5e00199`).
+- **Resultado:** proyecto publicado en https://github.com/ag1429823-lgtm/progracion-2; rama `main` sincronizada.
+- **Siguiente paso:** para futuros cambios, usar `git add`, `git commit` y `git push` (ver comandos en `CLAUDE.md`).
 
 ### [2026-11-30] — Creación de `ejercicio.html` para probar el código
 
