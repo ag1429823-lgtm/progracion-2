@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Playground JS</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 system-ui,sans-serif;background:#f5f6f8;color:#222}
+main{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;height:100vh}
+section{display:flex;flex-direction:column;min-height:0;background:#fff;border:1px solid #ddd;border-radius:6px;padding:10px}
+h2{margin:0 0 8px;font-size:14px}
+textarea{flex:1;width:100%;resize:none;border:1px solid #ccc;border-radius:4px;padding:8px;font:13px/1.5 monospace}
+pre{flex:1;margin:0;overflow:auto;border:1px solid #ccc;border-radius:4px;padding:8px;font:13px/1.5 monospace;white-space:pre-wrap}
+div{display:flex;gap:8px;align-items:center;margin-top:8px}
+button{padding:6px 12px;cursor:pointer}
+span{color:#666;font-size:12px}
+.warn{color:#a15c00}
+.error{color:#c00}
+</style>
+</head>
+<body>
+<main>
+<section>
+<h2>Editor</h2>
+<textarea id="code">console.log('Hola desde el sandbox');
+console.warn('Esto es un aviso');
+console.error('Esto es un error');
+console.log('Suma:', [1, 2, 3].reduce((a, b) => a + b, 0));
+console.log({ ok: true });</textarea>
+<div><button id="run">Ejecutar</button><button id="clear">Limpiar</button><span>Ctrl+Enter</span></div>
+</section>
+<section>
+<h2>Salida</h2>
+<pre id="out"></pre>
+</section>
+</main>
+<iframe id="frame" sandbox="allow-scripts" hidden></iframe>
+<script>
+const editor = document.getElementById('code');
+const out = document.getElementById('out');
+const frame = document.getElementById('frame');
+const show = (type, text) => {
+  const line = document.createElement('div');
+  line.className = type;
+  line.textContent = text;
+  out.append(line);
+};
+addEventListener('message', e => {
+  if (e.source !== frame.contentWindow) return; // Ignora mensajes de otros marcos.
+  show(e.data.type, e.data.text);
+});
+function run() {
+  out.textContent = '';
+  const payload = JSON.stringify(editor.value).replace(/</g, '\\u003c'); // Evita cerrar un <script> del srcdoc.
+  frame.srcdoc = `<script>
+const send = (type, ...args) => parent.postMessage({type, text: args.map(v => {
+  if (v instanceof Error) return v.message;
+  if (typeof v === 'string') return v;
+  try { const s = JSON.stringify(v); return s === undefined ? String(v) : s; }
+  catch { return String(v); }
+}).join(' ')}, '*'); // El sandbox sin allow-same-origin tiene origen null.
+for (const level of ['log', 'warn', 'error']) console[level] = (...a) => send(level, ...a);
+addEventListener('error', e => send('error', e.message));
+addEventListener('unhandledrejection', e => send('error', String(e.reason?.message || e.reason)));
+<\/script><script>
+try { new Function(${payload})(); } catch (e) { send('error', e.message); }
+<\/script>`; // El escape evita cerrar el <script> del documento principal.
+}
+document.getElementById('run').onclick = run;
+document.getElementById('clear').onclick = () => { out.textContent = ''; };
+editor.addEventListener('keydown', e => {
+  if (e.ctrlKey && e.key === 'Enter') { e.preventDefault(); run(); }
+});
+run();
+</script>
+</body>
+</html>

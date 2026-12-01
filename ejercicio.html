@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ejercicio DOM</title>
+<style>
+body { font-family: system-ui, sans-serif; margin: 20px; }
+table { border-collapse: collapse; }
+td { border: 1px solid #999; padding: 4px 8px; }
+tr:first-child { font-weight: bold; background: #eee; }
+.reprueba { background: #fdd; }
+</style>
+</head>
+<body>
+<h1>Lista</h1>
+<ul id="lista"></ul>
+
+<h1>Notas</h1>
+<div id="contenedor-tabla"></div>
+
+<script>
+function crearItem(texto, clase) {
+  const li = document.createElement('li');
+  li.textContent = texto;
+  if (clase) li.className = clase;
+  return li;
+}
+
+function llenarLista(lista, textos) {
+  const fragmento = document.createDocumentFragment();
+  for (const texto of textos) {
+    fragmento.append(crearItem(texto));
+  }
+  lista.append(fragmento);
+  return textos.length;
+}
+
+function tablaDeNotas(alumnos) {
+  const tabla = document.createElement('table');
+  const encabezado = tabla.insertRow();
+  encabezado.insertCell().textContent = 'Alumno';
+  encabezado.insertCell().textContent = 'Nota';
+  for (const alumno of alumnos) {
+    const fila = tabla.insertRow();
+    fila.insertCell().textContent = alumno.nombre;
+    fila.insertCell().textContent = alumno.nota;
+    if (alumno.nota < 6) fila.classList.add('reprueba');
+  }
+  return tabla;
+}
+
+const lista = document.getElementById('lista');
+console.log('Elementos agregados:', llenarLista(lista, ['Manzana', 'Pera', 'Uva']));
+
+const alumnos = [
+  { nombre: 'Ana', nota: 8 },
+  { nombre: 'Luis', nota: 5 },
+  { nombre: 'Marta', nota: 6 }
+];
+document.getElementById('contenedor-tabla').append(tablaDeNotas(alumnos));
+</script>
+</body>
+</html>
