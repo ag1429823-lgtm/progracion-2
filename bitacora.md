@@ -40,6 +40,7 @@ Registro de lo que Alex practica, aprende o intenta, separado del detalle técni
 |---|---|---|
 | 2026-11-30 | Ejercicio de DOM: `crearItem`, `llenarLista` y `tablaDeNotas` | En curso |
 | 2026-12-01 | Publicación del proyecto en GitHub (`Progracion-2`) | Terminada |
+| 2026-12-01 | Organización y publicación de las prácticas de JavaScript | Terminada |
 
 Para añadir una actividad, copia esta línea y cambia los datos:
 `| YYYY-MM-DD | Descripción breve | En curso / Terminada |`
@@ -47,6 +48,14 @@ Para añadir una actividad, copia esta línea y cambia los datos:
 ---
 
 ## Registro
+
+### [2026-12-01] — Prácticas de JavaScript añadidas al repositorio
+
+- **Motivo:** Alex pidió buscar y subir la carpeta «Nueva carpeta» del escritorio, que contiene sus prácticas de JavaScript.
+- **Acciones realizadas:** se copió el contenido a `practicas-js/` dentro del proyecto y se subió al repositorio `Progracion-2` (commit `69db1cf`).
+- **Archivos afectados:** `practicas-js/` (6 archivos `.js` en las subcarpetas `1` y `(3)`).
+- **Resultado:** prácticas publicadas en https://github.com/ag1429823-lgtm/progracion-2/tree/main/practicas-js.
+- **Siguiente paso:** corregir los errores de sintaxis que tienen algunos archivos cuando Alex quiera practicar.
 
 ### [2026-12-01] — Publicación del proyecto en GitHub
 

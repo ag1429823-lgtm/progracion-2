@@ -65,6 +65,7 @@ Lugares, comandos y material de consulta para esta carpeta.
 | `CLAUDE.md` | Este archivo: instrucciones, perfil, habilidades y recursos. |
 | `index.html` | Playground de JavaScript aislado: editor, salida y ejecución en sandbox. |
 | `ejercicio.html` | Ejercicio de DOM con `crearItem`, `llenarLista` y `tablaDeNotas`, con datos de ejemplo. |
+| `practicas-js/` | Prácticas de JavaScript de Alex, organizadas en subcarpetas. |
 
 ### Enlaces y referencias
 - *Pendiente: añadir documentación de APIs, repositorios, librerías o guías que se usen en el proyecto.*
@@ -114,3 +115,4 @@ Lugares, comandos y material de consulta para esta carpeta.
 | 2026-11-30 | Se añadió la obligación de registrar las actividades de Alex en la sección «Actividades de Alex» de `bitacora.md`. |
 | 2026-11-30 | Se añadió `ejercicio.html` a los recursos de la carpeta. |
 | 2026-12-01 | Proyecto publicado en GitHub y comandos de Git documentados. |
+| 2026-12-01 | Se añadieron las prácticas de JavaScript en `practicas-js/`. |
