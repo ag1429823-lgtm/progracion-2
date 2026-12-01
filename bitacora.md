@@ -40,7 +40,7 @@ Registro de lo que Alex practica, aprende o intenta, separado del detalle técni
 |---|---|---|
 | 2026-11-30 | Ejercicio de DOM: `crearItem`, `llenarLista` y `tablaDeNotas` | En curso |
 | 2026-12-01 | Publicación del proyecto en GitHub (`Progracion-2`) | Terminada |
-| 2026-12-01 | Organización y publicación de las prácticas de JavaScript | Terminada |
+| 2026-12-01 | Organización y publicación de las prácticas de JavaScript (carpetas 1, 3 y 4) | Terminada |
 
 Para añadir una actividad, copia esta línea y cambia los datos:
 `| YYYY-MM-DD | Descripción breve | En curso / Terminada |`
@@ -48,6 +48,14 @@ Para añadir una actividad, copia esta línea y cambia los datos:
 ---
 
 ## Registro
+
+### [2026-12-01] — Carpeta 4 de prácticas agregada
+
+- **Motivo:** Alex pidió subir las carpetas 4, 3 y 1.
+- **Acciones realizadas:** se sincronizaron las carpetas `1`, `(3)` y `(4)`; las dos primeras ya estaban subidas y la carpeta `(4)` se añadió con sus tres archivos (commit `94fda2a`).
+- **Archivos afectados:** `practicas-js/(4)/` (`4 semana.js`, `scripts5.js`, `viernes.js`).
+- **Resultado:** las tres carpetas están publicadas en el repositorio.
+- **Siguiente paso:** ninguna pendiente.
 
 ### [2026-12-01] — Prácticas de JavaScript añadidas al repositorio
 
