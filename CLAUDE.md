@@ -68,6 +68,7 @@ Lugares, comandos y material de consulta para esta carpeta.
 | `practicas-js/` | Prácticas de JavaScript de Alex, organizadas en subcarpetas. |
 | `ejercicio2.html` | Funciones `alternarTema`, `mostrarOcultar` y `dato`, con botones de prueba. |
 | `ejercicio3.html` | Contador que no baja de 0, botón de tema y botón de detalle; reutiliza las funciones de `ejercicio2.html`. |
+| `ejercicio3.js` | JavaScript del ejercicio 3, separado del HTML. |
 
 ### Enlaces y referencias
 - *Pendiente: añadir documentación de APIs, repositorios, librerías o guías que se usen en el proyecto.*
@@ -120,3 +121,4 @@ Lugares, comandos y material de consulta para esta carpeta.
 | 2026-12-01 | Se añadieron las prácticas de JavaScript en `practicas-js/`. |
 | 2026-12-01 | Se añadió `ejercicio2.html` con las tres funciones que cambian la página. |
 | 2026-12-01 | Se añadió `ejercicio3.html` con contador, tema y detalle. |
+| 2026-12-01 | El JavaScript de `ejercicio3` se separó en `ejercicio3.js`. |

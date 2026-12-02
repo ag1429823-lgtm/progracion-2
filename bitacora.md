@@ -42,7 +42,7 @@ Registro de lo que Alex practica, aprende o intenta, separado del detalle técni
 | 2026-12-01 | Publicación del proyecto en GitHub (`Progracion-2`) | Terminada |
 | 2026-12-01 | Organización y publicación de las prácticas de JavaScript (carpetas 1, 3 y 4) | Terminada |
 | 2026-12-01 | Ejercicio de funciones: tema, mostrar/ocultar y `data-*` | En curso |
-| 2026-12-01 | Ejercicio de contador, tema y detalle (`ejercicio3.html`) | Terminada |
+| 2026-12-01 | Ejercicio de contador, tema y detalle (`ejercicio3.html` y `ejercicio3.js`) | Terminada |
 
 Para añadir una actividad, copia esta línea y cambia los datos:
 `| YYYY-MM-DD | Descripción breve | En curso / Terminada |`
@@ -55,7 +55,7 @@ Para añadir una actividad, copia esta línea y cambia los datos:
 
 - **Motivo:** Alex pidió el código del ejercicio de contador, tema y detalle.
 - **Acciones realizadas:** se creó `ejercicio3.html` con un contador que no baja de 0, el botón de tema que reutiliza `alternarTema()` y el botón de detalle que reutiliza `mostrarOcultar(id)`.
-- **Archivos afectados:** `ejercicio3.html`, `bitacora.md`, `CLAUDE.md`.
+- **Archivos afectados:** `ejercicio3.html`, `ejercicio3.js`, `bitacora.md`, `CLAUDE.md`.
 - **Resultado:** archivo listo para abrir en el navegador y probar los tres botones.
 - **Siguiente paso:** ninguna pendiente.
 
