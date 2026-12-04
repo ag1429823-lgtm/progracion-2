@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Papelería Alex</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
+  <style src = "estilos.css"></style>
+</head>
+<body>
+  <h1>Papelería Alex</h1>
+
+  <main>
+    <section>
+      <h2>Catálogo</h2>
+
+      <input id="busqueda" type="search" placeholder="Buscar producto...">
+
+      <select id="categoria">
+        <option value="todas">Todas las categorías</option>
+        <option value="Escritura">Escritura</option>
+        <option value="Cuadernos">Cuadernos</option>
+        <option value="Útiles">Útiles</option>
+      </select>
+
+      <div id="catalogo" class="catalogo"></div>
+    </section>
+
+    <section>
+      <h2>Carrito</h2>
+
+      <div id="carrito"></div>
+      <p id="total">Total: $0.00</p>
+
+      <input id="cupon" type="text" placeholder="Cupón">
+      <button id="aplicar-cupon">Aplicar</button>
+
+      <p><button id="finalizar">Finalizar pedido</button></p>
+      <p id="codigo-pedido"></p>
+    </section>
+
+    <section>
+      <h2>Resumen por categoría</h2>
+      <div id="resumen"></div>
+    </section>
+
+    <p id="mensaje" role="status"></p>
+  </main>
+</body>
+</html>
